@@ -1,0 +1,42 @@
+"One inch tall: outside" by Voyager
+https://one-inch-tall-outside-t9wuuu.voyager.site/
+
+Code, models, pictures and sounds: CC BY 4.0 (CC-BY-4.0.txt). If you change it, say what you changed.
+The pieces below keep their own licenses.
+
+
+1. files/rooms/: the kitchen and the child's room (models, and the light and colors in the pictures) contain
+changed versions of these pieces. They were scaled, simplified, some of them recolored, joined into one model
+per room, and their light was baked.
+
+NVIDIA USDCraft, Apache License 2.0 (Apache-2.0.txt):
+Standard Bed Pillow, Traditional Straw-Look Broom, Enamel Camp Pot, Classic Wooden Clothespin,
+Four-Tine Dinner Fork, Retro Freestanding Gas Stove, Sink Base Cabinet, Drawer-Over-Door Kitchen Base Cabinet,
+Faucet with a Filtered Water Tap, Two-Door Wall Cabinet, Narrow Single-Door Wall Cabinet,
+Low Wide Walnut Bookcase, Plush Duck Dog Toy, Retro Pastel Refrigerator, Heavy-Duty Scrub Sponge,
+Child's Animal Slipper, Two-Handle Soup Bowl, Double-Wall Stainless Kids Soup Bowl, Enamel Retro Kettle,
+Large Chocolate-Brown Teddy Bear Plush, Wooden Alphabet Block, Wooden Toy Train, Flat Wooden Spatula
+
+CC0 1.0 (CC0-1.0.txt):
+Rico Cilliers (Poly Haven): Brass Pot 01, Potted Plant 01
+James Ray Cock (Poly Haven): Potted Plant 04
+Jenelle van Heerden (Poly Haven): Oak Veneer 01
+Amal Kumar (Poly Haven): Painted Plaster Wall
+Kirill Sannikov (Poly Haven): Painted Wooden Chair 02
+Dario Barresi (Poly Haven): Patio Tiles
+Serhii Khromov (Poly Haven): Wooden Table 02
+ambientCG (ambientcg.com): Cork 003, Day Environment HDRI 068, Fabric 016, Painted Wood 009 A, Wood 003
+
+
+2. files/surfaces/: soil, wood, metal, clouds and so on, resized, recolored and packed. CC0 1.0 (CC0-1.0.txt):
+Poly Haven: Farm Soil, Park Dirt, Sand 02, Concrete Floor 03, Asphalt 02, Gravel Floor 02, Forest Leaves 04,
+Wood Chip Path, Brown Mud Rocks 01, Jolcham Oak Bark 01, Red Brick 03, Weathered Brown Planks,
+Kloofendal 48d Partly Cloudy (Pure Sky)
+ambientCG (ambientcg.com): Wood Siding 009, Wood 002, Clay 002, Metal 023, Metal 014, Painted Metal 002,
+Rubber 004, Cardboard 004, Plastic 004
+
+
+3. Software that npm installs and that ends up in site/app.js: three.js and meshoptimizer, MIT (MIT.txt).
+three.js contains fflate by Arjun Barrett, MIT.
+
+Links to every original: CREDITS.md in the project on Voyager Vault.

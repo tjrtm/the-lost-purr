@@ -1,0 +1,143 @@
+# Credits
+
+**"One inch tall: outside" by Voyager**, https://one-inch-tall-outside-t9wuuu.voyager.site/, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If you change it, say what you changed.
+
+**This copy is changed.** It is an adventure for two players now, "The Lost Purr": two toys that fold between a car and a cat, seven chapters, a start page, split screen, controllers, playing together online, a camera, films, sounds and music of its own. The old free ride is still in it, with a jump, a double jump, a dodge and an air roll, and with friends who can ride along. The apartment's walls were made higher for the scooter. The [README](README.md#what-changed-in-this-version) lists it. The places, animals, surfaces and most models are the ones listed below.
+
+## In this folder
+
+| Part | Source | License |
+| --- | --- | --- |
+| Pictures and film in `media/` | Recorded from the page, with the page's own sound. They show the pieces listed below | CC BY 4.0 |
+| Code in `source/` | Written for this game and for version 1 | CC BY 4.0 |
+| Places, helicopter and phone: `source/files/parts/`, `source/files/heli/` | See [Made for this game](#made-for-this-game) and [Generated on Voyager](#generated-on-voyager-then-changed) | CC BY 4.0 |
+| Cat, rider, ants and small things: `cat/`, `rider/`, `ant/`, `kids/` and `things/` in `source/files/` | See the same two lists | CC BY 4.0 |
+| Surfaces: `source/files/surfaces/` | See [Surfaces outside](#surfaces-outside) | CC0 1.0 |
+| The apartment: `source/files/rooms/`, and WebP copies of its pictures in `source/plain/` | Our own pieces joined with changed library pieces, see [In the apartment](#in-the-apartment) | CC BY 4.0, library pieces CC0 1.0 or Apache 2.0 |
+
+The license texts are in `source/LICENSES/`, with a notice that names the library pieces.
+
+## Made for this game
+
+| Part | How | License |
+| --- | --- | --- |
+| The eleven places outside: patio, porch, lawn, oak hill, vegetable garden, garage, creek and pond, street, playground, downtown, building site | Modeled in Blender with code, animated with code. The animals listed under "Generated on Voyager" are the exceptions | CC BY 4.0 |
+| Houses, trees, cars, fences, curbs and the town behind the fences | Modeled in Blender with code | CC BY 4.0 |
+| Toy helicopter, magnet, little phone | Modeled in Blender with code, painted with code | CC BY 4.0 |
+| Robot mower and beach ball that come by on their own | Modeled in Blender with code | CC BY 4.0 |
+| Rider, scooter, robot vacuum, ants and the small things in the apartment | Made with code for version 1, [One inch tall](https://one-inch-tall-y3c23f.voyager.site/), and used again | CC BY 4.0 |
+| Sky color, grass, water, chalk drawings, tracks in the sand | Computed by the page | CC BY 4.0 |
+| All sounds and the short tunes | Computed by the page. No recordings | CC BY 4.0 |
+
+New in this copy, all made with code by a Claude agent, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) like the rest: the two tin toys, the big cat's collar and bells, everything the seven chapters are built from, their materials, words, sounds and music. No library pieces, no recordings, no generated pictures.
+
+Signs, books, cars and shops are made up. No real brands.
+
+## Generated on Voyager, then changed
+
+| Part | How | License |
+| --- | --- | --- |
+| The cat | From version 1. Reference pictures with Nano Banana 3, raw shape and coat colors with Tripo H3.5. Cleaned body, tail, eyes, whiskers, fur, skeleton and movement made with code. For the patio, code bends the sitting cat into a lying one and adds two front paws | CC BY 4.0 |
+| Biscuit, the old dog downtown | Reference picture with Nano Banana 3, raw shape with Tripo H3.5, then changed with code | CC BY 4.0 |
+| The brown dog that runs past | Reference picture with Nano Banana 3, raw shape with Tripo H3.5. Skeleton and gallop made with code | CC BY 4.0 |
+| The duck on the pond and her ducklings | Reference picture generated on Voyager, raw shape with Tripo H3.5. The ducklings are a simpler copy. Movement made with code | CC BY 4.0 |
+| The frog in the storm drain | Reference picture with Nano Banana 3, raw shape with Tripo H3.5. Cleaned, rigged and animated with code | CC BY 4.0 |
+| The pigeons on the street and playground | Reference picture with Nano Banana 3, raw shape with Tripo H3.1. Cleaned, rigged and animated with code | CC BY 4.0 |
+| The mouse in the garage | Reference picture with Nano Banana 3, raw shape with Tripo H3.5. Cut down, dressed, rigged and animated with code | CC BY 4.0 |
+| The garden gnome by the porch | Reference picture with Nano Banana 3, raw shape with Tripo H3.5. Rebuilt with fewer triangles and a new picture | CC BY 4.0 |
+| The bull frog in the pond | Modeled with code. Only the picture it follows was generated on Voyager | CC BY 4.0 |
+
+## Surfaces outside
+
+Pictures of soil, wood, metal and so on from the free Voyager library, on the ground and on most models. They were resized, recolored and packed for the game. If you want one, take the original from its own page.
+
+| Used for | Original | Made by | License |
+| --- | --- | --- | --- |
+| Lawn soil | [Farm Soil](https://voyager.so/vault/assets/voyager/farm-soil) | Amal Kumar (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Worn path | [Park Dirt](https://voyager.so/vault/assets/voyager/park-dirt) | Christopher Melani (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Sand | [Sand 02](https://voyager.so/vault/assets/voyager/sand-02) | Charlotte Baglioni (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Sidewalk | [Concrete Floor 03](https://voyager.so/vault/assets/voyager/concrete-floor-03) | Rob Tuytel, Matterfield (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Cracked asphalt | [Asphalt 02](https://voyager.so/vault/assets/voyager/asphalt-02) | Rob Tuytel (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Gravel | [Gravel Floor 02](https://voyager.so/vault/assets/voyager/gravel-floor-02) | Jenelle van Heerden, Dimitrios Savva (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Leaf litter and bark mulch | [Forest Leaves 04](https://voyager.so/vault/assets/voyager/forest-leaves-04) | Rob Tuytel (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Leaf litter and bark mulch | [Wood Chip Path](https://voyager.so/vault/assets/voyager/wood-chip-path) | Dimitrios Savva (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Wet pebbled mud | [Brown Mud Rocks 01](https://voyager.so/vault/assets/voyager/brown-mud-rocks-01) | Rob Tuytel (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Bark | [Jolcham Oak Bark 01](https://voyager.so/vault/assets/voyager/jolcham-oak-bark-01) | Charlotte Baglioni (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Brick | [Red Brick 03](https://voyager.so/vault/assets/voyager/red-brick-03) | Rob Tuytel (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Weathered boards | [Weathered Brown Planks](https://voyager.so/vault/assets/voyager/weathered-brown-planks) | Dimitrios Savva, Rico Cilliers (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Painted siding | [Wood Siding 009](https://voyager.so/vault/assets/voyager/woodsiding009) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Planed wood | [Wood 002](https://voyager.so/vault/assets/voyager/wood002) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Terracotta | [Clay 002](https://voyager.so/vault/assets/voyager/clay002) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Rusted steel | [Metal 023](https://voyager.so/vault/assets/voyager/metal023) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Galvanized metal | [Metal 014](https://voyager.so/vault/assets/voyager/metal014) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Painted metal | [Painted Metal 002](https://voyager.so/vault/assets/voyager/paintedmetal002) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Hose rubber | [Rubber 004](https://voyager.so/vault/assets/voyager/rubber004) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Cardboard | [Cardboard 004](https://voyager.so/vault/assets/voyager/cardboard004) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Plastic | [Plastic 004](https://voyager.so/vault/assets/voyager/plastic004) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Clouds | [Kloofendal 48d Partly Cloudy (Pure Sky)](https://voyager.so/vault/assets/voyager/kloofendal-48d-partly-cloudy-puresky) | Greg Zaal, Jarod Guest (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+## Lettering
+
+The letters on signs, books, labels and toys are pictures or flat shapes. No font files are in the game. The buttons and texts on the screen use the fonts of your own device.
+
+| Where | Typeface | License of the font |
+| --- | --- | --- |
+| Downtown | Abril Fatface, Bebas Neue, Limelight, Lobster, Old Standard, Patrick Hand, Righteous, Rye | [SIL Open Font License 1.1](https://openfontlicense.org) |
+| Downtown | Permanent Marker | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| Vegetable garden | Caveat, Patrick Hand | SIL Open Font License 1.1 |
+| Patio, garage, building site | Fira Sans Condensed | SIL Open Font License 1.1 |
+| Patio | Noto Serif Display | SIL Open Font License 1.1 |
+| Patio, playground, building site | URW Gothic, URW Bookman | AGPL 3.0 with font exception |
+| Lawn | Liberation Sans Narrow | GPL 2.0 with font exception |
+| Porch | DejaVu Serif | [DejaVu license](https://dejavu-fonts.github.io/License.html) |
+
+All other lettering was drawn stroke by stroke with code.
+
+## In the apartment
+
+36 pieces and materials from the free Voyager library furnish the kitchen and the child's room, as in version 1. For the game they were scaled, simplified, some of them recolored, and their light was baked. If you want one, take the original from its own page.
+
+| Part | Made by | License |
+| --- | --- | --- |
+| [Standard Bed Pillow](https://voyager.so/vault/assets/voyager/bed-pillow-01) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Brass Pot 01](https://voyager.so/vault/assets/voyager/brass-pot-01) | Rico Cilliers (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Traditional Straw-Look Broom](https://voyager.so/vault/assets/voyager/broom-04) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Enamel Camp Pot](https://voyager.so/vault/assets/voyager/camping-cook-pot-06) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Classic Wooden Clothespin](https://voyager.so/vault/assets/voyager/clothespin-01) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Cork 003](https://voyager.so/vault/assets/voyager/cork003) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Day Environment HDRI 068](https://voyager.so/vault/assets/voyager/dayenvironmenthdri068) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Fabric 016](https://voyager.so/vault/assets/voyager/fabric016) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Four-Tine Dinner Fork](https://voyager.so/vault/assets/voyager/fork-01) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Retro Freestanding Gas Stove](https://voyager.so/vault/assets/voyager/freestanding-gas-range-04) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Sink Base Cabinet](https://voyager.so/vault/assets/voyager/kitchen-base-cabinet-05) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Drawer-Over-Door Kitchen Base Cabinet](https://voyager.so/vault/assets/voyager/kitchen-base-cabinet-07) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Faucet with a Filtered Water Tap](https://voyager.so/vault/assets/voyager/kitchen-sink-faucet-10) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Two-Door Wall Cabinet](https://voyager.so/vault/assets/voyager/kitchen-wall-cabinet-01) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Narrow Single-Door Wall Cabinet](https://voyager.so/vault/assets/voyager/kitchen-wall-cabinet-04) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Oak Veneer 01](https://voyager.so/vault/assets/voyager/oak-veneer-01) | Jenelle van Heerden (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Low Wide Walnut Bookcase](https://voyager.so/vault/assets/voyager/open-bookshelf-03) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Painted Plaster Wall](https://voyager.so/vault/assets/voyager/painted-plaster-wall) | Amal Kumar (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Painted Wooden Chair 02](https://voyager.so/vault/assets/voyager/painted-wooden-chair-02) | Kirill Sannikov (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Painted Wood 009 A](https://voyager.so/vault/assets/voyager/paintedwood009a) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Patio Tiles](https://voyager.so/vault/assets/voyager/patio-tiles) | Dario Barresi (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Plush Duck Dog Toy](https://voyager.so/vault/assets/voyager/plush-dog-chew-toy-02) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Potted Plant 01](https://voyager.so/vault/assets/voyager/potted-plant-01) | Rico Cilliers (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Potted Plant 04](https://voyager.so/vault/assets/voyager/potted-plant-04) | James Ray Cock (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Retro Pastel Refrigerator](https://voyager.so/vault/assets/voyager/refrigerator-05) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Heavy-Duty Scrub Sponge](https://voyager.so/vault/assets/voyager/scrub-sponge-01) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Child's Animal Slipper](https://voyager.so/vault/assets/voyager/slipper-04) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Two-Handle Soup Bowl](https://voyager.so/vault/assets/voyager/soup-bowl-02) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Double-Wall Stainless Kids Soup Bowl](https://voyager.so/vault/assets/voyager/soup-bowl-08) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Enamel Retro Kettle](https://voyager.so/vault/assets/voyager/stovetop-whistling-kettle-02) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Large Chocolate-Brown Teddy Bear Plush](https://voyager.so/vault/assets/voyager/teddy-bear-plush-03) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Wooden Alphabet Block](https://voyager.so/vault/assets/voyager/toy-building-block-07) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Wooden Toy Train](https://voyager.so/vault/assets/voyager/toy-train-set-01) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Wood 003](https://voyager.so/vault/assets/voyager/wood003) | ambientCG (ambientcg.com) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Flat Wooden Spatula](https://voyager.so/vault/assets/voyager/wooden-spoon-03) | NVIDIA USDCraft | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Wooden Table 02](https://voyager.so/vault/assets/voyager/wooden-table-02) | Serhii Khromov (Poly Haven) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+## Software
+
+The page draws with [three.js](https://threejs.org) (MIT) and unpacks models with [meshoptimizer](https://github.com/zeux/meshoptimizer) (MIT). [esbuild](https://esbuild.github.io) (MIT) builds it. They aren't in this folder, `npm install` fetches them.
+
+Tools used, not included: [Blender](https://www.blender.org) (GPL), [gltfpack](https://github.com/zeux/meshoptimizer) (MIT), [Playwright](https://playwright.dev) (Apache 2.0), FFmpeg.
